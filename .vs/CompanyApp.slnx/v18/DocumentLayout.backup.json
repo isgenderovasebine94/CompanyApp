@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\CompanyApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|c:\\users\\user\\desktop\\companyapp\\companyapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|solutionrelative:companyapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|c:\\users\\user\\desktop\\companyapp\\companyapp\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|solutionrelative:companyapp\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|c:\\users\\user\\desktop\\companyapp\\companyapp\\models\\confidentialproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|solutionrelative:companyapp\\models\\confidentialproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|c:\\users\\user\\desktop\\companyapp\\companyapp\\utilities\\utilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|solutionrelative:companyapp\\utilities\\utilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|c:\\users\\user\\desktop\\companyapp\\companyapp\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|solutionrelative:companyapp\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|c:\\users\\user\\desktop\\companyapp\\companyapp\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|solutionrelative:companyapp\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|c:\\users\\user\\desktop\\companyapp\\companyapp\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|solutionrelative:companyapp\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|c:\\users\\user\\desktop\\companyapp\\companyapp\\interfaces\\iworkable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|solutionrelative:companyapp\\interfaces\\iworkable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|c:\\users\\user\\desktop\\companyapp\\companyapp\\companyapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E4C9EDB9-0150-459B-9E43-74D4A56E70B4}|CompanyApp\\CompanyApp.csproj|solutionrelative:companyapp\\companyapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Utilities.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Utilities\\Utilities.cs",
+              "RelativeDocumentMoniker": "CompanyApp\\Utilities\\Utilities.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Utilities\\Utilities.cs",
+              "RelativeToolTip": "CompanyApp\\Utilities\\Utilities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T11:03:11.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConfidentialProject.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Models\\ConfidentialProject.cs",
+              "RelativeDocumentMoniker": "CompanyApp\\Models\\ConfidentialProject.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Models\\ConfidentialProject.cs",
+              "RelativeToolTip": "CompanyApp\\Models\\ConfidentialProject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T11:02:20.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "CompanyApp\\Models\\Project.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Models\\Project.cs",
+              "RelativeToolTip": "CompanyApp\\Models\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T11:01:51.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Models\\Manager.cs",
+              "RelativeDocumentMoniker": "CompanyApp\\Models\\Manager.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Models\\Manager.cs",
+              "RelativeToolTip": "CompanyApp\\Models\\Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T11:01:26.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "CompanyApp\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Models\\Employee.cs",
+              "RelativeToolTip": "CompanyApp\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T11:01:00.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "CompanyApp\\Models\\Person.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Models\\Person.cs",
+              "RelativeToolTip": "CompanyApp\\Models\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T11:00:27.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IWorkable.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Interfaces\\IWorkable.cs",
+              "RelativeDocumentMoniker": "CompanyApp\\Interfaces\\IWorkable.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Interfaces\\IWorkable.cs",
+              "RelativeToolTip": "CompanyApp\\Interfaces\\IWorkable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:59:11.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CompanyApp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\CompanyApp.csproj",
+              "RelativeDocumentMoniker": "CompanyApp\\CompanyApp.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\CompanyApp.csproj",
+              "RelativeToolTip": "CompanyApp\\CompanyApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-19T10:58:14.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Program.cs",
+              "RelativeDocumentMoniker": "CompanyApp\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CompanyApp\\CompanyApp\\Program.cs",
+              "RelativeToolTip": "CompanyApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:57:34.741Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
